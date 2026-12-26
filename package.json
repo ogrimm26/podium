@@ -1,0 +1,16 @@
+{
+  "name": "podium",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A conducting game with a recorded orchestra",
+  "scripts": {
+    "start": "python3 -m http.server 8000 -d dist",
+    "build": "python3 build.py",
+    "test": "node test/run.mjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "jsdom": "^31.3.0",
+    "node-web-audio-api": "^2.3.0"
+  }
+}

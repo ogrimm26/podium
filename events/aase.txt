@@ -1,0 +1,1574 @@
+#key	0.0	4	2.0
+#map	1	140236421745760
+#map	2	140236398310752
+0.0	0.0	1	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	66	0.25	
+0.0	0.0	1	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	p
+0.0	0.0	1	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+#key	0.0	4	2.0
+#map	3	140236391665280
+#map	4	140236392681120
+0.0	0.0	1	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.5	
+0.0	0.0	1	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	p
+#key	0.0	4	2.0
+#map	5	140236387190720
+#map	6	140236389439456
+0.0	0.0	1	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+0.0	0.0	1	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	p
+#key	0.0	4	2.0
+#map	7	140236412408064
+#map	8	140236392141088
+0.0	0.0	1	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	50	0.25	
+0.0	0.0	1	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	p
+0.0	0.0	1	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+#key	0.0	4	2.0
+#key	0.0	4	2.0
+#map	9	140236407503424
+#map	10	140236409912736
+0.0	0.0	1	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.25	
+0.0	0.0	1	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	dyn	p
+0.0	0.0	1	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+0.25	0.0	1	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.25	
+0.25	0.0	1	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+0.25	0.0	1	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.25	
+0.25	0.0	1	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+0.25	0.0	1	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.25	
+0.25	0.0	1	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+0.5	0.0	1	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.5	
+0.5	0.0	1	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.5	
+0.5	0.0	1	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	58	0.5	
+0.5	0.0	1	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	49	0.5	
+0.5	0.0	1	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.5	
+1.0	0.0	2	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	66	0.25	
+1.0	0.0	2	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+1.0	0.0	2	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.5	
+1.0	0.0	2	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+1.0	0.0	2	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	50	0.25	
+1.0	0.0	2	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+1.0	0.0	2	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.25	
+1.0	0.0	2	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+1.25	0.0	2	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.25	
+1.25	0.0	2	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+1.25	0.0	2	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.25	
+1.25	0.0	2	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+1.25	0.0	2	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.25	
+1.25	0.0	2	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+1.5	0.0	2	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.5	
+1.5	0.0	2	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.5	
+1.5	0.0	2	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	58	0.5	
+1.5	0.0	2	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	49	0.5	
+1.5	0.0	2	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.5	
+2.0	0.0	3	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	74	0.25	
+2.0	0.0	3	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+2.0	0.0	3	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	62	0.25	
+2.0	0.0	3	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+2.0	0.0	3	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+2.0	0.0	3	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	50	0.25	
+2.0	0.0	3	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+2.0	0.0	3	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.25	
+2.0	0.0	3	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+2.25	0.0	3	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.25	
+2.25	0.0	3	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+2.25	0.0	3	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	61	0.25	
+2.25	0.0	3	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+2.25	0.0	3	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	52	0.125	
+2.25	0.0	3	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	49	0.125	
+2.375	0.0	3	0.375	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.125	
+2.375	0.0	3	0.375	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+2.375	0.0	3	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.125	
+2.375	0.0	3	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+2.5	0.0	3	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.25	
+2.5	0.0	3	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+2.5	0.0	3	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	59	0.25	
+2.5	0.0	3	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+2.5	0.0	3	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+2.5	0.0	3	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	55	0.25	
+2.5	0.0	3	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+2.5	0.0	3	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	52	0.25	
+2.5	0.0	3	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+2.75	0.0	3	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.125	
+2.75	0.0	3	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	61	0.125	
+2.75	0.0	3	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.25	
+2.75	0.0	3	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+2.75	0.0	3	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.25	
+2.75	0.0	3	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+2.875	0.0	3	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	74	0.125	
+2.875	0.0	3	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+2.875	0.0	3	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	62	0.125	
+2.875	0.0	3	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+3.0	0.0	4	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	76	0.25	
+3.0	0.0	4	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+3.0	0.0	4	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	64	0.25	
+3.0	0.0	4	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+3.0	0.0	4	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+3.0	0.0	4	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+3.0	0.0	4	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	52	0.25	
+3.0	0.0	4	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+3.0	0.0	4	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	49	0.25	
+3.0	0.0	4	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+3.25	0.0	4	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	74	0.25	
+3.25	0.0	4	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	62	0.25	
+3.25	0.0	4	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.125	
+3.25	0.0	4	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.125	
+3.375	0.0	4	0.375	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	56	0.125	
+3.375	0.0	4	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	52	0.125	
+3.5	0.0	4	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.375	
+3.5	0.0	4	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+3.5	0.0	4	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	61	0.375	
+3.5	0.0	4	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+3.5	0.0	4	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	58	0.375	
+3.5	0.0	4	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+3.5	0.0	4	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	49	0.375	
+3.5	0.0	4	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+3.5	0.0	4	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.375	
+3.5	0.0	4	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+3.875	0.0	4	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.125
+3.875	0.0	4	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.125
+3.875	0.0	4	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.125
+3.875	0.0	4	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	rest	0.125
+3.875	0.0	4	0.875	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	0.125
+4.0	0.0	5	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	66	0.25	
+4.0	0.0	5	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	pp
+4.0	0.0	5	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	upbow
+4.0	0.0	5	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+4.0	0.0	5	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.5	
+4.0	0.0	5	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	pp
+4.0	0.0	5	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	upbow
+4.0	0.0	5	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+4.0	0.0	5	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+4.0	0.0	5	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	pp
+4.0	0.0	5	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	art	upbow
+4.0	0.0	5	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	tie
+4.0	0.0	5	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	50	0.25	
+4.0	0.0	5	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	pp
+4.0	0.0	5	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	upbow
+4.0	0.0	5	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+4.0	0.0	5	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.25	
+4.0	0.0	5	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	dyn	pp
+4.0	0.0	5	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	art	upbow
+4.0	0.0	5	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+4.25	0.0	5	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.25	
+4.25	0.0	5	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.25	
+4.25	0.0	5	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.25	
+4.5	0.0	5	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.5	
+4.5	0.0	5	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+4.5	0.0	5	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	65	0.5	
+4.5	0.0	5	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+4.5	0.0	5	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+4.5	0.0	5	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	49	0.5	
+4.5	0.0	5	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+4.5	0.0	5	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	55	0.5	
+4.5	0.0	5	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+5.0	0.0	6	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	66	0.25	
+5.0	0.0	6	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+5.0	0.0	6	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.5	
+5.0	0.0	6	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+5.0	0.0	6	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+5.0	0.0	6	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	tie
+5.0	0.0	6	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	50	0.25	
+5.0	0.0	6	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+5.0	0.0	6	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.25	
+5.0	0.0	6	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+5.25	0.0	6	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.25	
+5.25	0.0	6	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.25	
+5.25	0.0	6	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+5.25	0.0	6	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.25	
+5.5	0.0	6	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.5	
+5.5	0.0	6	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+5.5	0.0	6	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	65	0.5	
+5.5	0.0	6	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+5.5	0.0	6	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+5.5	0.0	6	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	49	0.5	
+5.5	0.0	6	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	55	0.5	
+5.5	0.0	6	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+6.0	0.0	7	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	76	0.25	
+6.0	0.0	7	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+6.0	0.0	7	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	64	0.25	
+6.0	0.0	7	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+6.0	0.0	7	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+6.0	0.0	7	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+6.0	0.0	7	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	52	0.25	
+6.0	0.0	7	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+6.0	0.0	7	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	49	0.25	
+6.0	0.0	7	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+6.25	0.0	7	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	74	0.25	
+6.25	0.0	7	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	62	0.25	
+6.25	0.0	7	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.125	
+6.25	0.0	7	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.125	
+6.375	0.0	7	0.375	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	56	0.125	
+6.375	0.0	7	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	52	0.125	
+6.5	0.0	7	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.25	
+6.5	0.0	7	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	61	0.25	
+6.5	0.0	7	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	58	0.25	
+6.5	0.0	7	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	58	0.25	
+6.5	0.0	7	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.25	
+6.75	0.0	7	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	74	0.125	
+6.75	0.0	7	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	62	0.125	
+6.75	0.0	7	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.125	
+6.75	0.0	7	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	56	0.125	
+6.75	0.0	7	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	52	0.25	
+6.75	0.0	7	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+6.875	0.0	7	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	76	0.125	
+6.875	0.0	7	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+6.875	0.0	7	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	64	0.125	
+6.875	0.0	7	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+6.875	0.0	7	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	61	0.125	
+6.875	0.0	7	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+6.875	0.0	7	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	55	0.125	
+6.875	0.0	7	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+7.0	0.0	8	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	70	0.25	
+7.0	0.0	8	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+7.0	0.0	8	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	58	0.25	
+7.0	0.0	8	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+7.0	0.0	8	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.25	
+7.0	0.0	8	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	tie
+7.0	0.0	8	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.125	
+7.0	0.0	8	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+7.0	0.0	8	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.125	
+7.125	0.0	8	0.125	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	52	0.125	
+7.125	0.0	8	0.125	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	49	0.125	
+7.25	0.0	8	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.5	
+7.25	0.0	8	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+7.25	0.0	8	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	59	0.5	
+7.25	0.0	8	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+7.25	0.0	8	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.5	
+7.25	0.0	8	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	50	0.5	
+7.25	0.0	8	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+7.25	0.0	8	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.5	
+7.75	0.0	8	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.25
+7.75	0.0	8	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.25
+7.75	0.0	8	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.25
+7.75	0.0	8	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	rest	0.25
+7.75	0.0	8	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	0.25
+8.0	0.0	9	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.25	
+8.0	0.0	9	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	mf
+8.0	0.0	9	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	-1
+8.0	0.0	9	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	downbow
+8.0	0.0	9	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+8.0	0.0	9	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	73	0.5	
+8.0	0.0	9	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	mf
+8.0	0.0	9	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	downbow
+8.0	0.0	9	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	-1
+8.0	0.0	9	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.5	
+8.0	0.0	9	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	mf
+8.0	0.0	9	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	art	downbow
+8.0	0.0	9	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	-1
+8.0	0.0	9	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	57	0.25	
+8.0	0.0	9	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	mf
+8.0	0.0	9	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	downbow
+8.0	0.0	9	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	-1
+8.0	0.0	9	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+8.0	0.0	9	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.25	
+8.0	0.0	9	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	dyn	mf
+8.0	0.0	9	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	art	downbow
+8.0	0.0	9	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	-1
+8.0	0.0	9	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+8.25	0.0	9	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	78	0.25	
+8.25	0.0	9	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+8.25	0.0	9	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	61	0.25	
+8.25	0.0	9	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+8.25	0.0	9	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	57	0.25	
+8.25	0.0	9	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+8.5	0.0	9	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	80	0.5	
+8.5	0.0	9	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+8.5	0.0	9	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	73	0.5	
+8.5	0.0	9	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+8.5	0.0	9	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	65	0.5	
+8.5	0.0	9	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+8.5	0.0	9	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	56	0.5	
+8.5	0.0	9	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	1
+8.5	0.0	9	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	61	0.5	
+8.5	0.0	9	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	1
+9.0	0.0	10	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.25	
+9.0	0.0	10	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	-1
+9.0	0.0	10	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+9.0	0.0	10	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	73	0.5	
+9.0	0.0	10	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	-1
+9.0	0.0	10	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.5	
+9.0	0.0	10	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	-1
+9.0	0.0	10	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	57	0.25	
+9.0	0.0	10	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	-1
+9.0	0.0	10	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+9.0	0.0	10	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.25	
+9.0	0.0	10	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	-1
+9.0	0.0	10	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+9.25	0.0	10	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	78	0.25	
+9.25	0.0	10	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+9.25	0.0	10	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	61	0.25	
+9.25	0.0	10	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+9.25	0.0	10	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	57	0.25	
+9.25	0.0	10	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+9.5	0.0	10	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	80	0.5	
+9.5	0.0	10	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+9.5	0.0	10	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	73	0.5	
+9.5	0.0	10	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+9.5	0.0	10	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	65	0.5	
+9.5	0.0	10	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+9.5	0.0	10	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	56	0.5	
+9.5	0.0	10	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	1
+9.5	0.0	10	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	61	0.5	
+9.5	0.0	10	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	1
+10.0	0.0	11	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	81	0.25	
+10.0	0.0	11	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+10.0	0.0	11	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	69	0.25	
+10.0	0.0	11	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+10.0	0.0	11	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.5	
+10.0	0.0	11	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	57	0.25	
+10.0	0.0	11	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+10.0	0.0	11	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.25	
+10.0	0.0	11	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+10.25	0.0	11	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	80	0.25	
+10.25	0.0	11	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+10.25	0.0	11	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	68	0.25	
+10.25	0.0	11	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+10.25	0.0	11	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	59	0.125	
+10.25	0.0	11	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	56	0.125	
+10.375	0.0	11	0.375	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	61	0.125	
+10.375	0.0	11	0.375	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+10.375	0.0	11	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	57	0.125	
+10.375	0.0	11	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+10.5	0.0	11	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	78	0.25	
+10.5	0.0	11	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+10.5	0.0	11	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.25	
+10.5	0.0	11	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+10.5	0.0	11	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.5	
+10.5	0.0	11	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	62	0.25	
+10.5	0.0	11	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+10.5	0.0	11	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	59	0.25	
+10.5	0.0	11	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+10.75	0.0	11	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	80	0.125	
+10.75	0.0	11	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	68	0.125	
+10.75	0.0	11	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	61	0.25	
+10.75	0.0	11	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+10.75	0.0	11	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	57	0.25	
+10.75	0.0	11	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+10.875	0.0	11	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	81	0.125	
+10.875	0.0	11	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+10.875	0.0	11	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	69	0.125	
+10.875	0.0	11	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+11.0	0.0	12	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	83	0.25	
+11.0	0.0	12	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+11.0	0.0	12	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	71	0.25	
+11.0	0.0	12	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+11.0	0.0	12	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.5	
+11.0	0.0	12	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	59	0.25	
+11.0	0.0	12	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+11.0	0.0	12	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	56	0.25	
+11.0	0.0	12	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+11.25	0.0	12	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	81	0.25	
+11.25	0.0	12	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+11.25	0.0	12	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	69	0.25	
+11.25	0.0	12	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+11.25	0.0	12	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	61	0.125	
+11.25	0.0	12	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	57	0.125	
+11.375	0.0	12	0.375	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	63	0.125	
+11.375	0.0	12	0.375	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+11.375	0.0	12	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	59	0.125	
+11.375	0.0	12	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+11.5	0.0	12	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	80	0.375	
+11.5	0.0	12	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	68	0.375	
+11.5	0.0	12	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	65	0.375	
+11.5	0.0	12	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	56	0.375	
+11.5	0.0	12	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	61	0.375	
+11.875	0.0	12	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.125
+11.875	0.0	12	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.125
+11.875	0.0	12	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.125
+11.875	0.0	12	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	rest	0.125
+11.875	0.0	12	0.875	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	0.125
+12.0	0.0	13	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.25	
+12.0	0.0	13	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	p
+12.0	0.0	13	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	-1
+12.0	0.0	13	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+12.0	0.0	13	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	73	0.5	
+12.0	0.0	13	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	p
+12.0	0.0	13	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	-1
+12.0	0.0	13	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.5	
+12.0	0.0	13	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	p
+12.0	0.0	13	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	-1
+12.0	0.0	13	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	57	0.25	
+12.0	0.0	13	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	p
+12.0	0.0	13	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	-1
+12.0	0.0	13	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+12.0	0.0	13	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.25	
+12.0	0.0	13	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	dyn	p
+12.0	0.0	13	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	-1
+12.0	0.0	13	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+12.25	0.0	13	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	78	0.25	
+12.25	0.0	13	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+12.25	0.0	13	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	61	0.25	
+12.25	0.0	13	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+12.25	0.0	13	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	57	0.25	
+12.25	0.0	13	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+12.5	0.0	13	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	80	0.5	
+12.5	0.0	13	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+12.5	0.0	13	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	72	0.5	
+12.5	0.0	13	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+12.5	0.0	13	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.5	
+12.5	0.0	13	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+12.5	0.0	13	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	56	0.5	
+12.5	0.0	13	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	1
+12.5	0.0	13	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	62	0.5	
+12.5	0.0	13	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	1
+13.0	0.0	14	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.25	
+13.0	0.0	14	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	p
+13.0	0.0	14	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	-1
+13.0	0.0	14	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+13.0	0.0	14	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	73	0.5	
+13.0	0.0	14	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	p
+13.0	0.0	14	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	-1
+13.0	0.0	14	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.5	
+13.0	0.0	14	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	p
+13.0	0.0	14	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	-1
+13.0	0.0	14	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	57	0.25	
+13.0	0.0	14	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	p
+13.0	0.0	14	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	-1
+13.0	0.0	14	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+13.0	0.0	14	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.25	
+13.0	0.0	14	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	dyn	p
+13.0	0.0	14	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	-1
+13.0	0.0	14	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+13.25	0.0	14	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	78	0.25	
+13.25	0.0	14	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+13.25	0.0	14	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	61	0.25	
+13.25	0.0	14	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+13.25	0.0	14	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	57	0.25	
+13.25	0.0	14	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+13.5	0.0	14	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	80	0.5	
+13.5	0.0	14	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+13.5	0.0	14	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	72	0.5	
+13.5	0.0	14	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+13.5	0.0	14	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.5	
+13.5	0.0	14	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+13.5	0.0	14	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	56	0.5	
+13.5	0.0	14	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	1
+13.5	0.0	14	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	62	0.5	
+13.5	0.0	14	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	1
+14.0	0.0	15	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	83	0.25	
+14.0	0.0	15	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	p
+14.0	0.0	15	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	-1
+14.0	0.0	15	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+14.0	0.0	15	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	71	0.25	
+14.0	0.0	15	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	p
+14.0	0.0	15	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	-1
+14.0	0.0	15	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+14.0	0.0	15	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.5	
+14.0	0.0	15	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	p
+14.0	0.0	15	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	-1
+14.0	0.0	15	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	59	0.25	
+14.0	0.0	15	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	p
+14.0	0.0	15	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	-1
+14.0	0.0	15	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+14.0	0.0	15	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	56	0.25	
+14.0	0.0	15	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	dyn	p
+14.0	0.0	15	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	-1
+14.0	0.0	15	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+14.25	0.0	15	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	81	0.25	
+14.25	0.0	15	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+14.25	0.0	15	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	69	0.25	
+14.25	0.0	15	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+14.25	0.0	15	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	61	0.125	
+14.25	0.0	15	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	57	0.125	
+14.375	0.0	15	0.375	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	63	0.125	
+14.375	0.0	15	0.375	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+14.375	0.0	15	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	59	0.125	
+14.375	0.0	15	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+14.5	0.0	15	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	80	0.25	
+14.5	0.0	15	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+14.5	0.0	15	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	68	0.25	
+14.5	0.0	15	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+14.5	0.0	15	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	65	0.25	
+14.5	0.0	15	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+14.5	0.0	15	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	65	0.25	
+14.5	0.0	15	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+14.5	0.0	15	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	61	0.25	
+14.5	0.0	15	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+14.75	0.0	15	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	81	0.125	
+14.75	0.0	15	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	69	0.125	
+14.75	0.0	15	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.125	
+14.75	0.0	15	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	63	0.125	
+14.75	0.0	15	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	59	0.25	
+14.75	0.0	15	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+14.75	0.0	15	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	1
+14.875	0.0	15	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	83	0.125	
+14.875	0.0	15	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+14.875	0.0	15	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	71	0.125	
+14.875	0.0	15	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+14.875	0.0	15	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+14.875	0.0	15	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	68	0.125	
+14.875	0.0	15	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+14.875	0.0	15	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+14.875	0.0	15	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	62	0.125	
+14.875	0.0	15	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+14.875	0.0	15	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	1
+15.0	0.0	16	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	77	0.25	
+15.0	0.0	16	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+15.0	0.0	16	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	65	0.25	
+15.0	0.0	16	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	73	0.25	
+15.0	0.0	16	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	61	0.125	
+15.0	0.0	16	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+15.0	0.0	16	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	57	0.125	
+15.0	0.0	16	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+15.125	0.0	16	0.125	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	59	0.125	
+15.125	0.0	16	0.125	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+15.125	0.0	16	0.125	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	56	0.125	
+15.125	0.0	16	0.125	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+15.25	0.0	16	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	78	0.5	
+15.25	0.0	16	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	p
+15.25	0.0	16	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	-1
+15.25	0.0	16	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	tie
+15.25	0.0	16	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.5	
+15.25	0.0	16	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	p
+15.25	0.0	16	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	-1
+15.25	0.0	16	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	tie
+15.25	0.0	16	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	73	0.5	
+15.25	0.0	16	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	p
+15.25	0.0	16	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	-1
+15.25	0.0	16	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	tie
+15.25	0.0	16	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	57	0.5	
+15.25	0.0	16	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	p
+15.25	0.0	16	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	-1
+15.25	0.0	16	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	tie
+15.25	0.0	16	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.5	
+15.25	0.0	16	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	dyn	p
+15.25	0.0	16	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	-1
+15.25	0.0	16	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	tie
+15.75	0.0	16	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	78	0.125	
+15.75	0.0	16	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	fz
+15.75	0.0	16	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+15.75	0.0	16	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.125	
+15.75	0.0	16	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	fz
+15.75	0.0	16	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+15.75	0.0	16	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	73	0.125	
+15.75	0.0	16	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	fz
+15.75	0.0	16	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+15.75	0.0	16	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	57	0.125	
+15.75	0.0	16	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	fz
+15.75	0.0	16	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	1
+15.75	0.0	16	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.125	
+15.75	0.0	16	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	dyn	fz
+15.75	0.0	16	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	1
+15.875	0.0	16	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.125
+15.875	0.0	16	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.125
+15.875	0.0	16	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.125
+15.875	0.0	16	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	rest	0.125
+15.875	0.0	16	0.875	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	0.125
+16.0	0.0	17	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	78	0.25	
+16.0	0.0	17	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	f
+16.0	0.0	17	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	text	divisi
+16.0	0.0	17	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+16.0	0.0	17	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	66	0.25	
+16.0	0.0	17	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	f
+16.0	0.0	17	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+16.0	0.0	17	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	78	0.5	
+16.0	0.0	17	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	f
+16.0	0.0	17	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	text	divisi
+16.0	0.0	17	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.5	
+16.0	0.0	17	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.5	
+16.0	0.0	17	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	f
+16.0	0.0	17	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+16.0	0.0	17	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	f
+16.0	0.0	17	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	text	divisi
+16.0	0.0	17	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	62	0.25	
+16.0	0.0	17	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	f
+16.0	0.0	17	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	text	divisi a 3
+16.0	0.0	17	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+16.0	0.0	17	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	50	0.25	
+16.0	0.0	17	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	f
+16.0	0.0	17	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+#map	11	140236390008128
+16.0	0.0	17	0.0	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	47	0.25	
+16.0	0.0	17	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.25	
+16.0	0.0	17	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	dyn	f
+16.0	0.0	17	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+16.25	0.0	17	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	83	0.25	
+16.25	0.0	17	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.25	
+16.25	0.0	17	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	66	0.25	
+16.25	0.0	17	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+16.25	0.0	17	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.25	
+16.25	0.0	17	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+16.25	0.0	17	0.25	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	50	0.25	
+16.25	0.0	17	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.25	
+16.25	0.0	17	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+16.5	0.0	17	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	85	0.5	
+16.5	0.0	17	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+16.5	0.0	17	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.5	
+16.5	0.0	17	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+16.5	0.0	17	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	78	0.5	
+16.5	0.0	17	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.5	
+16.5	0.0	17	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	70	0.5	
+16.5	0.0	17	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	58	0.5	
+16.5	0.0	17	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	61	0.5	
+16.5	0.0	17	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.5	
+16.5	0.0	17	0.5	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	49	0.5	
+16.5	0.0	17	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.5	
+17.0	0.0	18	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	78	0.25	
+17.0	0.0	18	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+17.0	0.0	18	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	66	0.25	
+17.0	0.0	18	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+17.0	0.0	18	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	78	0.5	
+17.0	0.0	18	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.5	
+17.0	0.0	18	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.5	
+17.0	0.0	18	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+17.0	0.0	18	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	62	0.25	
+17.0	0.0	18	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+17.0	0.0	18	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	50	0.25	
+17.0	0.0	18	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+17.0	0.0	18	0.0	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	47	0.25	
+17.0	0.0	18	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.25	
+17.0	0.0	18	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+17.25	0.0	18	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	83	0.25	
+17.25	0.0	18	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.25	
+17.25	0.0	18	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	66	0.25	
+17.25	0.0	18	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+17.25	0.0	18	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.25	
+17.25	0.0	18	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+17.25	0.0	18	0.25	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	50	0.25	
+17.25	0.0	18	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.25	
+17.25	0.0	18	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+17.5	0.0	18	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	85	0.5	
+17.5	0.0	18	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+17.5	0.0	18	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.5	
+17.5	0.0	18	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+17.5	0.0	18	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	78	0.5	
+17.5	0.0	18	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.5	
+17.5	0.0	18	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	70	0.5	
+17.5	0.0	18	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	58	0.5	
+17.5	0.0	18	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	61	0.5	
+17.5	0.0	18	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.5	
+17.5	0.0	18	0.5	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	49	0.5	
+17.5	0.0	18	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.5	
+18.0	0.0	19	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	86	0.25	
+18.0	0.0	19	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+18.0	0.0	19	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	74	0.25	
+18.0	0.0	19	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+18.0	0.0	19	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	74	0.25	
+18.0	0.0	19	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	-1
+18.0	0.0	19	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+18.0	0.0	19	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	62	0.25	
+18.0	0.0	19	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	-1
+18.0	0.0	19	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+18.0	0.0	19	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.5	
+18.0	0.0	19	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	-1
+18.0	0.0	19	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+18.0	0.0	19	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	-1
+#map	12	140236415374432
+18.0	0.0	19	0.0	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	note	62	0.25	
+18.0	0.0	19	0.0	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	cresc	-1
+18.0	0.0	19	0.0	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	slur	-1
+#map	13	140236395272896
+18.0	0.0	19	0.0	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	50	0.25	
+18.0	0.0	19	0.0	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	47	0.25	
+18.0	0.0	19	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.25	
+18.0	0.0	19	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	-1
+18.0	0.0	19	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+18.25	0.0	19	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	85	0.25	
+18.25	0.0	19	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.25	
+18.25	0.0	19	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	73	0.25	
+18.25	0.0	19	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	61	0.25	
+18.25	0.0	19	0.25	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	note	64	0.125	
+18.25	0.0	19	0.25	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	49	0.125	
+18.25	0.0	19	0.25	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	52	0.125	
+18.25	0.0	19	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	49	0.125	
+18.375	0.0	19	0.375	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	note	66	0.125	
+18.375	0.0	19	0.375	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	slur	1
+18.375	0.0	19	0.375	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	54	0.125	
+18.375	0.0	19	0.375	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	50	0.125	
+18.375	0.0	19	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.125	
+18.375	0.0	19	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+18.5	0.0	19	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	83	0.25	
+18.5	0.0	19	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+18.5	0.0	19	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+18.5	0.0	19	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.25	
+18.5	0.0	19	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+18.5	0.0	19	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+18.5	0.0	19	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	71	0.25	
+18.5	0.0	19	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+18.5	0.0	19	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+18.5	0.0	19	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	59	0.25	
+18.5	0.0	19	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+18.5	0.0	19	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+18.5	0.0	19	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.5	
+18.5	0.0	19	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+18.5	0.0	19	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+18.5	0.0	19	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+18.5	0.0	19	0.5	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	note	67	0.25	
+18.5	0.0	19	0.5	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	slur	-1
+18.5	0.0	19	0.5	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	55	0.25	
+18.5	0.0	19	0.5	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	52	0.25	
+18.5	0.0	19	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	52	0.25	
+18.5	0.0	19	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+18.75	0.0	19	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	85	0.125	
+18.75	0.0	19	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.125	
+18.75	0.0	19	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	73	0.125	
+18.75	0.0	19	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	61	0.125	
+18.75	0.0	19	0.75	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	note	66	0.25	
+18.75	0.0	19	0.75	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	slur	1
+18.75	0.0	19	0.75	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	cresc	1
+18.75	0.0	19	0.75	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	54	0.25	
+18.75	0.0	19	0.75	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	50	0.25	
+18.75	0.0	19	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.25	
+18.75	0.0	19	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+18.75	0.0	19	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	1
+18.875	0.0	19	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	86	0.125	
+18.875	0.0	19	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+18.875	0.0	19	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	74	0.125	
+18.875	0.0	19	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+18.875	0.0	19	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	74	0.125	
+18.875	0.0	19	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+18.875	0.0	19	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+18.875	0.0	19	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	62	0.125	
+18.875	0.0	19	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+18.875	0.0	19	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+19.0	0.0	20	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	88	0.25	
+19.0	0.0	20	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+19.0	0.0	20	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	76	0.25	
+19.0	0.0	20	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+19.0	0.0	20	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	76	0.25	
+19.0	0.0	20	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+19.0	0.0	20	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	64	0.25	
+19.0	0.0	20	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+19.0	0.0	20	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.5	
+19.0	0.0	20	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+19.0	0.0	20	0.0	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	note	64	0.25	
+19.0	0.0	20	0.0	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	slur	-1
+19.0	0.0	20	0.0	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	52	0.25	
+19.0	0.0	20	0.0	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	49	0.25	
+19.0	0.0	20	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	49	0.25	
+19.0	0.0	20	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+19.25	0.0	20	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	86	0.25	
+19.25	0.0	20	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	74	0.25	
+19.25	0.0	20	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	74	0.25	
+19.25	0.0	20	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	62	0.25	
+19.25	0.0	20	0.25	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	note	66	0.125	
+19.25	0.0	20	0.25	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	50	0.125	
+19.25	0.0	20	0.25	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	54	0.125	
+19.25	0.0	20	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.125	
+19.375	0.0	20	0.375	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	note	68	0.125	
+19.375	0.0	20	0.375	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	slur	1
+19.375	0.0	20	0.375	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	52	0.125	
+19.375	0.0	20	0.375	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	56	0.125	
+19.375	0.0	20	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	52	0.125	
+19.375	0.0	20	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+19.5	0.0	20	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	85	0.375	
+19.5	0.0	20	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+19.5	0.0	20	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.375	
+19.5	0.0	20	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+19.5	0.0	20	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	73	0.375	
+19.5	0.0	20	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+19.5	0.0	20	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	61	0.375	
+19.5	0.0	20	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+19.5	0.0	20	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	70	0.375	
+19.5	0.0	20	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	58	0.375	
+19.5	0.0	20	0.5	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	note	61	0.375	
+19.5	0.0	20	0.5	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	54	0.375	
+19.5	0.0	20	0.5	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	49	0.375	
+19.5	0.0	20	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.375	
+19.875	0.0	20	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.125
+19.875	0.0	20	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.125
+19.875	0.0	20	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.125
+19.875	0.0	20	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	rest	0.125
+19.875	0.0	20	0.875	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	0.125
+20.0	0.0	21	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	78	0.25	
+20.0	0.0	21	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	ff
+20.0	0.0	21	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	66	0.25	
+20.0	0.0	21	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	ff
+20.0	0.0	21	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	78	0.25	
+20.0	0.0	21	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	ff
+20.0	0.0	21	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.25	
+20.0	0.0	21	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	ff
+20.0	0.0	21	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.25	
+20.0	0.0	21	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	ff
+20.0	0.0	21	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.25	
+20.0	0.0	21	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	ff
+20.0	0.0	21	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	62	0.25	
+20.0	0.0	21	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	ff
+20.0	0.0	21	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	50	0.25	
+20.0	0.0	21	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	ff
+20.0	0.0	21	0.0	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	47	0.25	
+20.0	0.0	21	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.25	
+20.0	0.0	21	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	dyn	ff
+20.25	0.0	21	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	83	0.25	
+20.25	0.0	21	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.25	
+20.25	0.0	21	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	78	0.25	
+20.25	0.0	21	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.25	
+20.25	0.0	21	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.25	
+20.25	0.0	21	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.25	
+20.25	0.0	21	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	66	0.25	
+20.25	0.0	21	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.25	
+20.25	0.0	21	0.25	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	50	0.25	
+20.25	0.0	21	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.25	
+20.5	0.0	21	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	85	0.5	
+20.5	0.0	21	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	accent
+20.5	0.0	21	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.5	
+20.5	0.0	21	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	77	0.5	
+20.5	0.0	21	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	accent
+20.5	0.0	21	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	65	0.5	
+20.5	0.0	21	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.5	
+20.5	0.0	21	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	art	accent
+20.5	0.0	21	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+20.5	0.0	21	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	61	0.5	
+20.5	0.0	21	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	accent
+20.5	0.0	21	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	55	0.5	
+20.5	0.0	21	0.5	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	49	0.5	
+20.5	0.0	21	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	55	0.5	
+20.5	0.0	21	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	art	accent
+21.0	0.0	22	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	78	0.25	
+21.0	0.0	22	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	66	0.25	
+21.0	0.0	22	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	78	0.25	
+21.0	0.0	22	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.25	
+21.0	0.0	22	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.25	
+21.0	0.0	22	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.25	
+21.0	0.0	22	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	62	0.25	
+21.0	0.0	22	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	50	0.25	
+21.0	0.0	22	0.0	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	47	0.25	
+21.0	0.0	22	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.25	
+21.25	0.0	22	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	83	0.25	
+21.25	0.0	22	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.25	
+21.25	0.0	22	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	78	0.25	
+21.25	0.0	22	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.25	
+21.25	0.0	22	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.25	
+21.25	0.0	22	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.25	
+21.25	0.0	22	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	66	0.25	
+21.25	0.0	22	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.25	
+21.25	0.0	22	0.25	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	50	0.25	
+21.25	0.0	22	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.25	
+21.5	0.0	22	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	85	0.5	
+21.5	0.0	22	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	accent
+21.5	0.0	22	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.5	
+21.5	0.0	22	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	77	0.5	
+21.5	0.0	22	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	accent
+21.5	0.0	22	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	65	0.5	
+21.5	0.0	22	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.5	
+21.5	0.0	22	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	art	accent
+21.5	0.0	22	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+21.5	0.0	22	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	61	0.5	
+21.5	0.0	22	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	accent
+21.5	0.0	22	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	55	0.5	
+21.5	0.0	22	0.5	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	49	0.5	
+21.5	0.0	22	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	55	0.5	
+21.5	0.0	22	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	art	accent
+22.0	0.0	23	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	88	0.25	
+22.0	0.0	23	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	accent
+22.0	0.0	23	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	76	0.25	
+22.0	0.0	23	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	76	0.25	
+22.0	0.0	23	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	accent
+22.0	0.0	23	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	64	0.25	
+22.0	0.0	23	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.25	
+22.0	0.0	23	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	art	accent
+22.0	0.0	23	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.25	
+22.0	0.0	23	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	64	0.25	
+22.0	0.0	23	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	accent
+22.0	0.0	23	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	52	0.25	
+22.0	0.0	23	0.0	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	49	0.25	
+22.0	0.0	23	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	49	0.25	
+22.0	0.0	23	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	art	accent
+22.25	0.0	23	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	86	0.25	
+22.25	0.0	23	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	accent
+22.25	0.0	23	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	74	0.25	
+22.25	0.0	23	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	74	0.25	
+22.25	0.0	23	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	accent
+22.25	0.0	23	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	62	0.25	
+22.25	0.0	23	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.25	
+22.25	0.0	23	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	art	accent
+22.25	0.0	23	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.25	
+22.25	0.0	23	0.25	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	note	66	0.125	
+22.25	0.0	23	0.25	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	art	accent
+22.25	0.0	23	0.25	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	50	0.125	
+22.25	0.0	23	0.25	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	54	0.125	
+22.25	0.0	23	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.125	
+22.25	0.0	23	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	art	accent
+22.25	0.0	23	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+22.375	0.0	23	0.375	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	note	68	0.125	
+22.375	0.0	23	0.375	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	art	accent
+22.375	0.0	23	0.375	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	52	0.125	
+22.375	0.0	23	0.375	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	56	0.125	
+22.375	0.0	23	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	52	0.125	
+22.375	0.0	23	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+22.375	0.0	23	0.375	(4 . 4)	9	10	contrabassi	-12	Contrabassi	art	accent
+22.5	0.0	23	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	85	0.25	
+22.5	0.0	23	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	accent
+22.5	0.0	23	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.25	
+22.5	0.0	23	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	73	0.25	
+22.5	0.0	23	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	accent
+22.5	0.0	23	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	61	0.25	
+22.5	0.0	23	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	70	0.25	
+22.5	0.0	23	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	art	accent
+22.5	0.0	23	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	58	0.25	
+22.5	0.0	23	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	70	0.25	
+22.5	0.0	23	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	accent
+22.5	0.0	23	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	58	0.25	
+22.5	0.0	23	0.5	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	54	0.25	
+22.5	0.0	23	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.25	
+22.5	0.0	23	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	art	accent
+22.75	0.0	23	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	86	0.125	
+22.75	0.0	23	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	accent
+22.75	0.0	23	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	74	0.125	
+22.75	0.0	23	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	74	0.125	
+22.75	0.0	23	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	accent
+22.75	0.0	23	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	62	0.125	
+22.75	0.0	23	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.125	
+22.75	0.0	23	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	art	accent
+22.75	0.0	23	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.125	
+22.75	0.0	23	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	68	0.125	
+22.75	0.0	23	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	accent
+22.75	0.0	23	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	56	0.125	
+22.75	0.0	23	0.75	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	52	0.25	
+22.75	0.0	23	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	52	0.25	
+22.75	0.0	23	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	art	accent
+22.875	0.0	23	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	88	0.125	
+22.875	0.0	23	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	accent
+22.875	0.0	23	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	76	0.125	
+22.875	0.0	23	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	76	0.125	
+22.875	0.0	23	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	accent
+22.875	0.0	23	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	64	0.125	
+22.875	0.0	23	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	73	0.125	
+22.875	0.0	23	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	art	accent
+22.875	0.0	23	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	61	0.125	
+22.875	0.0	23	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	67	0.125	
+22.875	0.0	23	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	accent
+22.875	0.0	23	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	55	0.125	
+23.0	0.0	24	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	82	0.25	
+23.0	0.0	24	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	accent
+23.0	0.0	24	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	70	0.25	
+23.0	0.0	24	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	70	0.25	
+23.0	0.0	24	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	accent
+23.0	0.0	24	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	58	0.25	
+23.0	0.0	24	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	78	0.25	
+23.0	0.0	24	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	art	accent
+23.0	0.0	24	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.25	
+23.0	0.0	24	0.0	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	note	66	0.125	
+23.0	0.0	24	0.0	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	art	accent
+23.0	0.0	24	0.0	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	50	0.125	
+23.0	0.0	24	0.0	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	54	0.125	
+23.0	0.0	24	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.125	
+23.0	0.0	24	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	art	accent
+23.0	0.0	24	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+23.125	0.0	24	0.125	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	note	64	0.125	
+23.125	0.0	24	0.125	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	art	accent
+23.125	0.0	24	0.125	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	49	0.125	
+23.125	0.0	24	0.125	(4 . 4)	7	13	two	0	Violoncelli (con sordini)	note	52	0.125	
+23.125	0.0	24	0.125	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	49	0.125	
+23.125	0.0	24	0.125	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+23.125	0.0	24	0.125	(4 . 4)	9	10	contrabassi	-12	Contrabassi	art	accent
+23.25	0.0	24	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	83	0.5	
+23.25	0.0	24	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	accent
+23.25	0.0	24	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.5	
+23.25	0.0	24	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	71	0.5	
+23.25	0.0	24	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	accent
+23.25	0.0	24	0.25	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	59	0.5	
+23.25	0.0	24	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	78	0.5	
+23.25	0.0	24	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	art	accent
+23.25	0.0	24	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.5	
+23.25	0.0	24	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	62	0.5	
+23.25	0.0	24	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	accent
+23.25	0.0	24	0.25	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	50	0.5	
+23.25	0.0	24	0.25	(4 . 4)	7	11		0	Violoncelli (con sordini)	note	47	0.5	
+23.25	0.0	24	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.5	
+23.25	0.0	24	0.25	(4 . 4)	9	10	contrabassi	-12	Contrabassi	art	accent
+23.75	0.0	24	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.25
+23.75	0.0	24	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.25
+23.75	0.0	24	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.25
+23.75	0.0	24	0.75	(4 . 4)	7	12	one	0	Violoncelli (con sordini)	rest	0.25
+23.75	0.0	24	0.75	(4 . 4)	7	11		0	Violoncelli (con sordini)	rest	0.25
+23.75	0.0	24	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	0.25
+24.0	0.0	25	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	83	0.25	
+24.0	0.0	25	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	p
+24.0	0.0	25	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	upbow
+24.0	0.0	25	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+24.0	0.0	25	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	77	0.5	
+24.0	0.0	25	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	p
+24.0	0.0	25	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	upbow
+24.0	0.0	25	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+24.0	0.0	25	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.25	
+24.0	0.0	25	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	p
+24.0	0.0	25	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+24.0	0.0	25	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	67	0.5	
+24.0	0.0	25	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	p
+24.0	0.0	25	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	upbow
+24.0	0.0	25	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+24.0	0.0	25	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	1.0
+24.25	0.0	25	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	82	0.25	
+24.25	0.0	25	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	73	0.25	
+24.5	0.0	25	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	81	0.5	
+24.5	0.0	25	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+24.5	0.0	25	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	78	0.5	
+24.5	0.0	25	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+24.5	0.0	25	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	74	0.5	
+24.5	0.0	25	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+24.5	0.0	25	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	62	0.5	
+24.5	0.0	25	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+25.0	0.0	26	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	83	0.25	
+25.0	0.0	26	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+25.0	0.0	26	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	77	0.5	
+25.0	0.0	26	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+25.0	0.0	26	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.25	
+25.0	0.0	26	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+25.0	0.0	26	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	67	0.5	
+25.0	0.0	26	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+25.0	0.0	26	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	1.0
+25.25	0.0	26	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	82	0.25	
+25.25	0.0	26	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	73	0.25	
+25.5	0.0	26	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	81	0.5	
+25.5	0.0	26	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+25.5	0.0	26	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	78	0.5	
+25.5	0.0	26	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+25.5	0.0	26	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	74	0.5	
+25.5	0.0	26	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+25.5	0.0	26	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	62	0.5	
+25.5	0.0	26	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+26.0	0.0	27	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	83	0.25	
+26.0	0.0	27	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	pp
+26.0	0.0	27	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	-1
+26.0	0.0	27	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+26.0	0.0	27	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	77	0.5	
+26.0	0.0	27	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	pp
+26.0	0.0	27	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	-1
+26.0	0.0	27	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+26.0	0.0	27	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.25	
+26.0	0.0	27	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	pp
+26.0	0.0	27	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	-1
+26.0	0.0	27	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+26.0	0.0	27	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	67	0.5	
+26.0	0.0	27	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	pp
+26.0	0.0	27	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	-1
+26.0	0.0	27	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+26.0	0.0	27	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	1.0
+26.25	0.0	27	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	82	0.25	
+26.25	0.0	27	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	73	0.25	
+26.5	0.0	27	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	81	0.5	
+26.5	0.0	27	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+26.5	0.0	27	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+26.5	0.0	27	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	tie
+26.5	0.0	27	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	78	0.5	
+26.5	0.0	27	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+26.5	0.0	27	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+26.5	0.0	27	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	74	0.25	
+26.5	0.0	27	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	59	0.5	
+26.5	0.0	27	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+26.5	0.0	27	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	1
+26.75	0.0	27	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	73	0.125	
+26.875	0.0	27	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	72	0.125	
+26.875	0.0	27	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+26.875	0.0	27	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+27.0	0.0	28	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	81	0.25	
+27.0	0.0	28	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	decr	-1
+27.0	0.0	28	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	downbow
+27.0	0.0	28	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+27.0	0.0	28	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	77	0.5	
+27.0	0.0	28	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	downbow
+27.0	0.0	28	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	-1
+27.0	0.0	28	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+27.0	0.0	28	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	71	0.5	
+27.0	0.0	28	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	decr	-1
+27.0	0.0	28	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+27.0	0.0	28	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	61	0.5	
+27.0	0.0	28	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	decr	-1
+27.0	0.0	28	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+27.0	0.0	28	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	1.0
+27.25	0.0	28	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	79	0.25	
+27.5	0.0	28	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	78	0.375	
+27.5	0.0	28	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+27.5	0.0	28	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+27.5	0.0	28	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	73	0.375	
+27.5	0.0	28	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+27.5	0.0	28	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+27.5	0.0	28	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	70	0.375	
+27.5	0.0	28	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+27.5	0.0	28	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+27.5	0.0	28	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	66	0.375	
+27.5	0.0	28	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+27.5	0.0	28	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	1
+27.875	0.0	28	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.125
+27.875	0.0	28	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.125
+27.875	0.0	28	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.125
+27.875	0.0	28	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	rest	0.125
+28.0	0.0	29	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	76	0.25	
+28.0	0.0	29	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	p
+28.0	0.0	29	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	upbow
+28.0	0.0	29	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+28.0	0.0	29	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	70	0.5	
+28.0	0.0	29	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	p
+28.0	0.0	29	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	upbow
+28.0	0.0	29	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+28.0	0.0	29	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	64	0.25	
+28.0	0.0	29	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	p
+28.0	0.0	29	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+28.0	0.0	29	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	60	0.5	
+28.0	0.0	29	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	p
+28.0	0.0	29	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	upbow
+28.0	0.0	29	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+28.0	0.0	29	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	1.0
+28.25	0.0	29	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	75	0.25	
+28.25	0.0	29	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.25	
+28.5	0.0	29	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	74	0.5	
+28.5	0.0	29	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+28.5	0.0	29	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	71	0.5	
+28.5	0.0	29	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+28.5	0.0	29	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	67	0.5	
+28.5	0.0	29	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+28.5	0.0	29	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	55	0.5	
+28.5	0.0	29	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+29.0	0.0	30	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	76	0.25	
+29.0	0.0	30	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+29.0	0.0	30	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	70	0.5	
+29.0	0.0	30	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+29.0	0.0	30	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	64	0.25	
+29.0	0.0	30	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+29.0	0.0	30	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	60	0.5	
+29.0	0.0	30	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+29.0	0.0	30	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	1.0
+29.25	0.0	30	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	75	0.25	
+29.25	0.0	30	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.25	
+29.5	0.0	30	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	74	0.5	
+29.5	0.0	30	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+29.5	0.0	30	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	71	0.5	
+29.5	0.0	30	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+29.5	0.0	30	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	67	0.5	
+29.5	0.0	30	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+29.5	0.0	30	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	55	0.5	
+29.5	0.0	30	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+30.0	0.0	31	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	76	0.25	
+30.0	0.0	31	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	pp
+30.0	0.0	31	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	-1
+30.0	0.0	31	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+30.0	0.0	31	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	70	0.5	
+30.0	0.0	31	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	pp
+30.0	0.0	31	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	-1
+30.0	0.0	31	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+30.0	0.0	31	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	64	0.25	
+30.0	0.0	31	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	pp
+30.0	0.0	31	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+30.0	0.0	31	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	60	0.5	
+30.0	0.0	31	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	pp
+30.0	0.0	31	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	-1
+30.0	0.0	31	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+30.0	0.0	31	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	1.0
+30.25	0.0	31	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	75	0.25	
+30.25	0.0	31	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.25	
+30.25	0.0	31	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	-1
+30.5	0.0	31	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	74	0.5	
+30.5	0.0	31	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+30.5	0.0	31	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+30.5	0.0	31	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	tie
+30.5	0.0	31	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	71	0.5	
+30.5	0.0	31	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+30.5	0.0	31	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+30.5	0.0	31	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	67	0.25	
+30.5	0.0	31	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	55	0.5	
+30.5	0.0	31	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+30.5	0.0	31	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	1
+30.75	0.0	31	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	66	0.125	
+30.875	0.0	31	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	65	0.125	
+30.875	0.0	31	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+30.875	0.0	31	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+31.0	0.0	32	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	74	0.25	
+31.0	0.0	32	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	decr	-1
+31.0	0.0	32	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	downbow
+31.0	0.0	32	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+31.0	0.0	32	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	70	0.5	
+31.0	0.0	32	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	decr	-1
+31.0	0.0	32	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+31.0	0.0	32	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	64	0.5	
+31.0	0.0	32	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	decr	-1
+31.0	0.0	32	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+31.0	0.0	32	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.5	
+31.0	0.0	32	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	decr	-1
+31.0	0.0	32	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+31.0	0.0	32	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	1.0
+31.25	0.0	32	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	73	0.25	
+31.5	0.0	32	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.375	
+31.5	0.0	32	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+31.5	0.0	32	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+31.5	0.0	32	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.375	
+31.5	0.0	32	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+31.5	0.0	32	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+31.5	0.0	32	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	62	0.375	
+31.5	0.0	32	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+31.5	0.0	32	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+31.5	0.0	32	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	59	0.375	
+31.5	0.0	32	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+31.5	0.0	32	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	1
+31.875	0.0	32	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.125
+31.875	0.0	32	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.125
+31.875	0.0	32	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.125
+31.875	0.0	32	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	rest	0.125
+32.0	0.0	33	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.25	
+32.0	0.0	33	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	text	pi?
+32.0	0.0	33	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	upbow
+32.0	0.0	33	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+32.0	0.0	33	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	65	0.5	
+32.0	0.0	33	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	text	pi?
+32.0	0.0	33	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	upbow
+32.0	0.0	33	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+32.0	0.0	33	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.25	
+32.0	0.0	33	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	text	pi?
+32.0	0.0	33	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+32.0	0.0	33	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	55	0.5	
+32.0	0.0	33	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	text	pi?
+32.0	0.0	33	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	upbow
+32.0	0.0	33	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+32.0	0.0	33	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	55	0.5	
+32.0	0.0	33	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	dyn	pp
+32.0	0.0	33	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	art	upbow
+32.0	0.0	33	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+32.25	0.0	33	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	70	0.25	
+32.25	0.0	33	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	p
+32.25	0.0	33	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	61	0.25	
+32.25	0.0	33	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	p
+32.5	0.0	33	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	69	0.5	
+32.5	0.0	33	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+32.5	0.0	33	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.5	
+32.5	0.0	33	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+32.5	0.0	33	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	p
+32.5	0.0	33	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	62	0.5	
+32.5	0.0	33	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+32.5	0.0	33	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	50	0.5	
+32.5	0.0	33	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+32.5	0.0	33	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	p
+32.5	0.0	33	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.5	
+32.5	0.0	33	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+33.0	0.0	34	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.25	
+33.0	0.0	34	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+33.0	0.0	34	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	65	0.5	
+33.0	0.0	34	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+33.0	0.0	34	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.25	
+33.0	0.0	34	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+33.0	0.0	34	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	55	0.5	
+33.0	0.0	34	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+33.0	0.0	34	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	55	0.5	
+33.0	0.0	34	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+33.25	0.0	34	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	70	0.25	
+33.25	0.0	34	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	61	0.25	
+33.5	0.0	34	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	69	0.5	
+33.5	0.0	34	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+33.5	0.0	34	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.5	
+33.5	0.0	34	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+33.5	0.0	34	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	62	0.5	
+33.5	0.0	34	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+33.5	0.0	34	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	50	0.5	
+33.5	0.0	34	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+33.5	0.0	34	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.5	
+33.5	0.0	34	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+33.5	0.0	34	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	text	pi?
+34.0	0.0	35	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	71	0.25	
+34.0	0.0	35	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	pp
+34.0	0.0	35	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+34.0	0.0	35	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	65	0.5	
+34.0	0.0	35	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	pp
+34.0	0.0	35	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	-1
+34.0	0.0	35	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+34.0	0.0	35	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.25	
+34.0	0.0	35	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	pp
+34.0	0.0	35	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	-1
+34.0	0.0	35	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+34.0	0.0	35	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	55	0.5	
+34.0	0.0	35	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	pp
+34.0	0.0	35	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	-1
+34.0	0.0	35	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+34.0	0.0	35	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	55	0.5	
+34.0	0.0	35	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	dyn	pp
+34.0	0.0	35	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	-1
+34.0	0.0	35	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+34.25	0.0	35	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	70	0.25	
+34.25	0.0	35	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	-1
+34.25	0.0	35	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	61	0.25	
+34.5	0.0	35	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	69	0.5	
+34.5	0.0	35	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+34.5	0.0	35	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+34.5	0.0	35	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	tie
+34.5	0.0	35	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	66	0.5	
+34.5	0.0	35	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+34.5	0.0	35	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+34.5	0.0	35	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	62	0.25	
+34.5	0.0	35	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	50	0.5	
+34.5	0.0	35	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+34.5	0.0	35	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	1
+34.5	0.0	35	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	50	0.5	
+34.5	0.0	35	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+34.5	0.0	35	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	1
+34.75	0.0	35	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	61	0.125	
+34.875	0.0	35	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	60	0.125	
+34.875	0.0	35	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+34.875	0.0	35	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+35.0	0.0	36	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	69	0.25	
+35.0	0.0	36	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	decr	-1
+35.0	0.0	36	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	downbow
+35.0	0.0	36	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+35.0	0.0	36	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	65	0.5	
+35.0	0.0	36	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	decr	-1
+35.0	0.0	36	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+35.0	0.0	36	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	59	0.5	
+35.0	0.0	36	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	decr	-1
+35.0	0.0	36	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+35.0	0.0	36	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	49	0.5	
+35.0	0.0	36	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	decr	-1
+35.0	0.0	36	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+35.0	0.0	36	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	49	0.5	
+35.0	0.0	36	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	decr	-1
+35.0	0.0	36	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+35.25	0.0	36	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	67	0.25	
+35.5	0.0	36	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	66	0.375	
+35.5	0.0	36	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+35.5	0.0	36	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+35.5	0.0	36	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	61	0.375	
+35.5	0.0	36	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+35.5	0.0	36	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+35.5	0.0	36	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	58	0.375	
+35.5	0.0	36	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+35.5	0.0	36	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+35.5	0.0	36	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	54	0.375	
+35.5	0.0	36	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+35.5	0.0	36	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	1
+35.5	0.0	36	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	54	0.375	
+35.5	0.0	36	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+35.5	0.0	36	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	1
+35.875	0.0	36	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.125
+35.875	0.0	36	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.125
+35.875	0.0	36	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.125
+35.875	0.0	36	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	rest	0.125
+35.875	0.0	36	0.875	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	0.125
+36.0	0.0	37	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	64	0.25	
+36.0	0.0	37	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	upbow
+36.0	0.0	37	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+36.0	0.0	37	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	58	0.5	
+36.0	0.0	37	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	upbow
+36.0	0.0	37	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+36.0	0.0	37	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	52	0.25	
+36.0	0.0	37	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+36.0	0.0	37	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	48	0.5	
+36.0	0.0	37	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	upbow
+36.0	0.0	37	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+36.0	0.0	37	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	48	0.5	
+36.0	0.0	37	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+36.25	0.0	37	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	63	0.25	
+36.25	0.0	37	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	54	0.25	
+36.5	0.0	37	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	62	0.5	
+36.5	0.0	37	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+36.5	0.0	37	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	59	0.5	
+36.5	0.0	37	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+36.5	0.0	37	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	55	0.5	
+36.5	0.0	37	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+36.5	0.0	37	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	43	0.5	
+36.5	0.0	37	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+36.5	0.0	37	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	43	0.5	
+36.5	0.0	37	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+37.0	0.0	38	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	64	0.25	
+37.0	0.0	38	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+37.0	0.0	38	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	58	0.5	
+37.0	0.0	38	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+37.0	0.0	38	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	52	0.25	
+37.0	0.0	38	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+37.0	0.0	38	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	48	0.5	
+37.0	0.0	38	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+37.0	0.0	38	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	48	0.5	
+37.0	0.0	38	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+37.25	0.0	38	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	63	0.25	
+37.25	0.0	38	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	54	0.25	
+37.5	0.0	38	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	62	0.5	
+37.5	0.0	38	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+37.5	0.0	38	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	59	0.5	
+37.5	0.0	38	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+37.5	0.0	38	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	55	0.5	
+37.5	0.0	38	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+37.5	0.0	38	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	43	0.5	
+37.5	0.0	38	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+37.5	0.0	38	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	43	0.5	
+37.5	0.0	38	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+38.0	0.0	39	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	64	0.25	
+38.0	0.0	39	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+38.0	0.0	39	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	58	0.5	
+38.0	0.0	39	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	-1
+38.0	0.0	39	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+38.0	0.0	39	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	52	0.25	
+38.0	0.0	39	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+38.0	0.0	39	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	48	0.5	
+38.0	0.0	39	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	-1
+38.0	0.0	39	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	48	0.5	
+38.0	0.0	39	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	-1
+38.0	0.0	39	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+38.25	0.0	39	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	63	0.25	
+38.25	0.0	39	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	-1
+38.25	0.0	39	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	54	0.25	
+38.25	0.0	39	0.25	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	-1
+38.5	0.0	39	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	62	0.5	
+38.5	0.0	39	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+38.5	0.0	39	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+38.5	0.0	39	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	tie
+38.5	0.0	39	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	59	0.5	
+38.5	0.0	39	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+38.5	0.0	39	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+38.5	0.0	39	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	55	0.25	
+38.5	0.0	39	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	43	0.5	
+38.5	0.0	39	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	slur	1
+38.5	0.0	39	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	43	0.5	
+38.5	0.0	39	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+38.5	0.0	39	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	1
+38.75	0.0	39	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	54	0.125	
+38.875	0.0	39	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	53	0.125	
+38.875	0.0	39	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+38.875	0.0	39	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+39.0	0.0	40	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	62	0.25	
+39.0	0.0	40	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	decr	-1
+39.0	0.0	40	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	downbow
+39.0	0.0	40	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+39.0	0.0	40	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	58	0.5	
+39.0	0.0	40	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	decr	-1
+39.0	0.0	40	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	downbow
+39.0	0.0	40	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+39.0	0.0	40	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	52	0.5	
+39.0	0.0	40	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	decr	-1
+39.0	0.0	40	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+39.0	0.0	40	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	42	0.5	
+39.0	0.0	40	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	-1
+39.0	0.0	40	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	tie
+39.0	0.0	40	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	42	0.5	
+39.0	0.0	40	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	decr	-1
+39.0	0.0	40	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+39.25	0.0	40	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	61	0.25	
+39.5	0.0	40	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	59	0.375	
+39.5	0.0	40	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+39.5	0.0	40	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+39.5	0.0	40	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	59	0.375	
+39.5	0.0	40	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+39.5	0.0	40	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+39.5	0.0	40	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	50	0.375	
+39.5	0.0	40	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+39.5	0.0	40	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+39.5	0.0	40	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	42	0.375	
+39.5	0.0	40	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	1
+39.5	0.0	40	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.375	
+39.5	0.0	40	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+39.5	0.0	40	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	1
+39.875	0.0	40	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.125
+39.875	0.0	40	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.125
+39.875	0.0	40	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.125
+39.875	0.0	40	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	rest	0.125
+39.875	0.0	40	0.875	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	0.125
+40.0	0.0	41	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	62	0.25	
+40.0	0.0	41	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	decr	-1
+40.0	0.0	41	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	upbow
+40.0	0.0	41	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+40.0	0.0	41	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	58	0.5	
+40.0	0.0	41	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	decr	-1
+40.0	0.0	41	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	upbow
+40.0	0.0	41	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+40.0	0.0	41	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	52	0.5	
+40.0	0.0	41	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	decr	-1
+40.0	0.0	41	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+40.0	0.0	41	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	42	0.5	
+40.0	0.0	41	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	decr	-1
+40.0	0.0	41	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	tie
+40.0	0.0	41	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	42	0.5	
+40.0	0.0	41	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	decr	-1
+40.0	0.0	41	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+40.25	0.0	41	0.25	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	61	0.25	
+40.5	0.0	41	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	59	0.375	
+40.5	0.0	41	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+40.5	0.0	41	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	cresc	1
+40.5	0.0	41	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	59	0.375	
+40.5	0.0	41	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+40.5	0.0	41	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	cresc	1
+40.5	0.0	41	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	50	0.375	
+40.5	0.0	41	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+40.5	0.0	41	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	cresc	1
+40.5	0.0	41	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	42	0.375	
+40.5	0.0	41	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	cresc	1
+40.5	0.0	41	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.375	
+40.5	0.0	41	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+40.5	0.0	41	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	cresc	1
+40.875	0.0	41	0.875	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.125
+40.875	0.0	41	0.875	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.125
+40.875	0.0	41	0.875	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.125
+40.875	0.0	41	0.875	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	rest	0.125
+40.875	0.0	41	0.875	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	0.125
+41.0	0.0	42	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	62	0.5	
+41.0	0.0	42	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	text	decr.
+41.0	0.0	42	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	-1
+41.0	0.0	42	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	58	1.0	
+41.0	0.0	42	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	text	decr.
+41.0	0.0	42	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	-1
+41.0	0.0	42	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	52	1.0	
+41.0	0.0	42	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	text	decr.
+41.0	0.0	42	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	-1
+41.0	0.0	42	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	42	1.0	
+41.0	0.0	42	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	text	decr.
+41.0	0.0	42	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	tie
+41.0	0.0	42	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	42	1.0	
+41.0	0.0	42	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	text	decr.
+41.0	0.0	42	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	-1
+41.5	0.0	42	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	61	0.5	
+42.0	0.0	43	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	59	0.5	
+42.0	0.0	43	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	dyn	pp
+42.0	0.0	43	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	59	0.5	
+42.0	0.0	43	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	slur	1
+42.0	0.0	43	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	dyn	pp
+42.0	0.0	43	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	tie
+42.0	0.0	43	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	50	0.5	
+42.0	0.0	43	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	dyn	pp
+42.0	0.0	43	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	slur	1
+42.0	0.0	43	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	tie
+42.0	0.0	43	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	42	0.5	
+42.0	0.0	43	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	dyn	pp
+42.0	0.0	43	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	tie
+42.0	0.0	43	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.5	
+42.0	0.0	43	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	dyn	ppp
+42.0	0.0	43	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	slur	1
+42.0	0.0	43	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	tie
+42.5	0.0	43	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	59	0.125	
+42.5	0.0	43	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	slur	1
+42.5	0.0	43	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	59	0.125	
+42.5	0.0	43	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	50	0.125	
+42.5	0.0	43	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	42	0.125	
+42.5	0.0	43	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.125	
+42.625	0.0	43	0.625	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.125
+42.625	0.0	43	0.625	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.125
+42.625	0.0	43	0.625	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.125
+42.625	0.0	43	0.625	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	rest	0.125
+42.625	0.0	43	0.625	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	0.125
+42.75	0.0	43	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.25
+42.75	0.0	43	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.25
+42.75	0.0	43	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.25
+42.75	0.0	43	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	rest	0.25
+42.75	0.0	43	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	0.25
+43.0	0.0	44	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	59	0.5	
+43.0	0.0	44	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	upbow
+43.0	0.0	44	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	tie
+43.0	0.0	44	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	59	0.5	
+43.0	0.0	44	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	upbow
+43.0	0.0	44	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	tie
+43.0	0.0	44	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	50	0.5	
+43.0	0.0	44	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	tie
+43.0	0.0	44	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	42	0.5	
+43.0	0.0	44	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	upbow
+43.0	0.0	44	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	tie
+43.0	0.0	44	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.5	
+43.0	0.0	44	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	tie
+43.5	0.0	44	0.5	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	59	0.125	
+43.5	0.0	44	0.5	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	59	0.125	
+43.5	0.0	44	0.5	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	50	0.125	
+43.5	0.0	44	0.5	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	42	0.125	
+43.5	0.0	44	0.5	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	0.125	
+43.625	0.0	44	0.625	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.125
+43.625	0.0	44	0.625	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.125
+43.625	0.0	44	0.625	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.125
+43.625	0.0	44	0.625	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	rest	0.125
+43.625	0.0	44	0.625	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	0.125
+43.75	0.0	44	0.75	(4 . 4)	1	2	shared	0	Violini I (con sordini)	rest	0.25
+43.75	0.0	44	0.75	(4 . 4)	3	4	shared	0	Violini II (con sordini)	rest	0.25
+43.75	0.0	44	0.75	(4 . 4)	5	6	shared	0	Viole (con sordini)	rest	0.25
+43.75	0.0	44	0.75	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	rest	0.25
+43.75	0.0	44	0.75	(4 . 4)	9	10	contrabassi	-12	Contrabassi	rest	0.25
+44.0	0.0	45	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	note	59	1.0	
+44.0	0.0	45	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	art	fermata
+44.0	0.0	45	0.0	(4 . 4)	1	2	shared	0	Violini I (con sordini)	text	morendo
+44.0	0.0	45	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	note	59	1.0	
+44.0	0.0	45	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	art	fermata
+44.0	0.0	45	0.0	(4 . 4)	3	4	shared	0	Violini II (con sordini)	text	morendo
+44.0	0.0	45	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	note	50	1.0	
+44.0	0.0	45	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	art	fermata
+44.0	0.0	45	0.0	(4 . 4)	5	6	shared	0	Viole (con sordini)	text	morendo
+44.0	0.0	45	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	note	42	1.0	
+44.0	0.0	45	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	art	fermata
+44.0	0.0	45	0.0	(4 . 4)	7	8	shared	0	Violoncelli (con sordini)	text	morendo
+44.0	0.0	45	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	note	47	1.0	
+44.0	0.0	45	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	art	fermata
+44.0	0.0	45	0.0	(4 . 4)	9	10	contrabassi	-12	Contrabassi	text	morendo

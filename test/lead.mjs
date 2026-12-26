@@ -1,0 +1,4 @@
+/* how far the tune stands above everything else together, K weighted */
+import {render,E,W} from './render.mjs'; import fs from 'fs'; import {spawnSync} from 'child_process';
+const lead={dv2:['ca',28,40],b7_2:['fl',424,442],dv4:['cl',264,290],m25:['ob',68,90],clair:['ob',117,135],adag:['cl',0,16],be4:['fl',288,320],egm:['ob',27,33],king:['cl',116,132],tc3:['cl',288,306],mfo:['cl',48,56],k488:['pf',296,328],x:0};
+for(const id of (process.argv.slice(2).length?process.argv.slice(2):Object.keys(lead))){ const [p,a,b]=lead[id]; const r=spawnSync('node',['test/parts.mjs',id,a,b,p],{cwd:W,encoding:'utf8'}); const m={}; for(const t of r.stdout.matchAll(/(\w+)\s+(-[\d.]+|NaN)/g)) m[t[1]]=+t[2]; const o=10**(m.ALL/10)-10**(m[p]/10); console.log(id,p,m[p],'others',(10*Math.log10(o)).toFixed(1),'above',(m[p]-10*Math.log10(o)).toFixed(1)); }
